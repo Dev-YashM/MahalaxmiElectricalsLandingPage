@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply font-sans antialiased;
+    color: #25303d; /* palette-navy */
+  }
+}
+
+@layer components {
+  .section-padding {
+    @apply px-4 sm:px-6 lg:px-8 py-16 sm:py-20 lg:py-24;
+  }
+  .container-narrow {
+    @apply max-w-6xl mx-auto;
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center px-6 py-3 rounded-xl font-semibold transition-all duration-300 shadow-lg hover:shadow-xl hover:-translate-y-0.5;
+    color: #f8f6f2; /* palette-cream */
+    background-color: #25303d; /* palette-navy */
+    &:hover {
+      background-color: #1e2730; /* palette-navy-dark */
+      transform: translateY(-2px);
+    }
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center px-6 py-3 rounded-xl font-semibold border-2 transition-all duration-300;
+    color: #6b8294; /* palette-dusty */
+    background-color: #f8f6f2; /* palette-cream */
+    border-color: #6b8294; /* palette-dusty */
+    &:hover {
+      background-color: #6b8294; /* palette-dusty */
+      color: #f8f6f2; /* palette-cream */
+    }
+  }
+}
